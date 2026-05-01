@@ -1,0 +1,60 @@
+JASON KOFI ARMSTRONG-MENSAH
+Junior Business Analyst
+PROFESSIONAL SUMMARY
+Computer Science Engineering graduate with hands-on ERP development experience, a strong C#/.NET Core
+background, and a proven track record of delivering end-to-end technical solutions. Experienced in
+configuring and extending ERP systems (SAP IS-U), building REST APIs, and collaborating with
+cross-functional teams across operations and product domains. I’m ready to apply my ERP and C#
+skills within a Microsoft Dynamics 365 Business Central environment, contributing to system improvements, and
+end-user support .
++36205852594
+armstrongmensahjason@gmail.com
+PROJECTS
+SAP IS-U BILLING SIMULATION, PERSONAL PROJECT Jan 2026 - Mar 2026
+Built a small scale SAP IS-U sandbox environment that simulates end-to-end utility billing, from importing meter
+readings to calculating usage to creating invoices and sending out late notices.
+• Configured IS-U billing schema, rate categories, and dunning procedures in a test client
+• Implemented ABAP custom report to extract billing statistics and render formatted PDF invoices
+• Documented the full solution including test cases, configuration specs, and process flows
+STUDENT ATTENDANCE MANAGEMENT SYSTEM, THESIS PROJECT Feb 2025 - Jun 2025
+Developed computer vision-based identity system using TensorFlow + OpenCV
+• Architected the full system design for scalable AI deployment, including data ingestion, model inference, and cloud
+storage layers
+• Achieved grade 4.3/ 5.0; demonstrating rigorous software engineering methodology and end to end delivery
+SKILLS
+Development: C# / .NET Core REST API Design & Integration ABAP / ABAP OO Java, Python, Node.js SQL & Data
+Querying
+Integration & APIs: eCommerce platform integration concepts, IDoc basics CI/CD pipeline collaboration,
+Third-party partner coordination
+ERP & Business Systems: ERP Configuration, SAP IS-U (Billing, Device Mgmt, CCS), D365 Business Central /
+NAV (learning), IDoc & RFC/BAPI integration concepts
+Reporting & Data: SQL reporting & data extraction, Custom report development (ABAP/PDF), Dashboard
+design, Data ingestion & pipeline architecture, Power BI
+Soft Skills: Non-technical user communication, Cross-functional collaboration, End-user documentation
+Problem-solving & root cause analysis
+PROFESSIONAL EXPERIENCE
+DIGITAL PRODUCT DESIGN ASSOCIATE, EXTRAMUS.EU (ITALY) Dec 2024 - Feb 2025
+Designed a comprehensive HR platform from user flows and wireframes to high fidelity prototypes — translating
+complex HR processes into intuitive, user-friendly interfaces with structured data dashboards and seamless API
+integration.
+• Developed GenAI-assisted design workflows through prompt engineering, reducing iteration time by 15%.
+• Led the entire UX lifecycle for an HR platform, working with development teams to find the right balance
+between ease of use, and technical implementation.
+ASSOCIATE PRODUCT MANAGER INTERN, SIKABOX (US REMOTE) Sep 2023 - Sep 2024
+Led end to end product planning for a cloud based fintech Platform; defining features, prioritizing the backlog,
+and coordinating cross-functional teams.
+• Partnered with engineering on system architecture decisions and CI/ CD pipeline improvements, ensuring
+scalability, business alignment, and a 25% reduction in deployment time.
+• Conducted user research and feedback analysis to guide product improvements that elevated the overall user
+experience.
+Education
+BSC COMPUTER SCIENCE ENGINEERING
+University of Debrecen , Hungary
+Sep 2021 - Jan 2026
+4.3 / 5.0
+CERTIFICATIONS
+SAP Certified Associate: SAP Learning Hub (in progress)
+Microsoft Dynamics 365 Business Central (Microsoft Learning)
+SAP Solution Manager (SAP Learning)
+AWS Generative Al for Developers: Amazon Web Services 2025
+Introduction to Scrum Master Profession: IBM 2025
